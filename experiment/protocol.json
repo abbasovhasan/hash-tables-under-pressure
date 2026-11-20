@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "graph": {"vertices": 4604, "edges": 119882},
+  "strategies": ["chaining", "linear"],
+  "hashes": ["fnv", "prefix"],
+  "load_percent": [25, 50, 70, 80, 90],
+  "degradation_miss_comparisons": 10,
+  "comparison_tolerance_fraction": 0.2,
+  "execution_order_seed": 1414,
+  "time_cap_seconds": 45,
+  "address_space_cap_mib": 512,
+  "compiler": "g++",
+  "compiler_flags": "-std=c++17 -O2 -Wall -Wextra -Wpedantic",
+  "pilot": {
+    "seeds": [1499],
+    "queries_per_class": 512,
+    "paths_per_outcome": 128,
+    "timing_repeats": 2
+  },
+  "main": {
+    "seeds": [1401, 1402, 1403, 1404, 1405],
+    "queries_per_class": 4096,
+    "paths_per_outcome": 512,
+    "timing_repeats": 7
+  }
+}
