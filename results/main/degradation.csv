@@ -1,0 +1,9 @@
+domain,index,hash,previous_load_percent,first_load_percent,mean_miss_at_crossing,seeds_at_or_above_threshold,seeds_at_crossing,missing_loads
+real,vertex,fnv,70,80,11.1859863281,5,5,
+real,vertex,prefix,70,80,14.48002929686,5,5,
+real,edge,fnv,70,80,11.745751953140001,5,5,
+real,edge,prefix,,25,49.228417968740004,5,5,
+random,vertex,fnv,70,80,11.549316406239999,4,5,
+random,vertex,prefix,70,80,11.65781249998,5,5,
+random,edge,fnv,70,80,12.07514648438,5,5,
+random,edge,prefix,,25,38.9060546875,5,5,

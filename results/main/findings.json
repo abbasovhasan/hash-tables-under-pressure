@@ -1,0 +1,44 @@
+{
+  "trials_by_status": {
+    "ok": 100
+  },
+  "wall_seconds": 23.693,
+  "hypotheses": {
+    "H1": {
+      "supported": true,
+      "increase_in_miss_comparisons": {
+        "vertex": {
+          "chaining": 0.653466796875,
+          "linear": 44.408984375
+        },
+        "edge": {
+          "chaining": 0.64765625,
+          "linear": 49.424462890605
+        }
+      }
+    },
+    "H2": {
+      "supported": true,
+      "within_twenty_percent": 32,
+      "eligible_cells": 32
+    },
+    "H3": {
+      "supported": true
+    },
+    "H4": {
+      "supported": true
+    },
+    "hit_penalties_at_eighty": {
+      "chaining": {
+        "real_vertex": 0.25610351562800004,
+        "real_edge": 23.483886718755997,
+        "random_edge": 12.60620117189
+      },
+      "linear": {
+        "real_vertex": 0.8500976562479998,
+        "real_edge": 71.024804687492,
+        "random_edge": 26.416796874988
+      }
+    }
+  }
+}

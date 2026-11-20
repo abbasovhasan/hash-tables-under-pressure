@@ -1,0 +1,32 @@
+{
+  "phase": "main",
+  "started_at_utc": "2026-11-20T15:59:31+00:00",
+  "protocol_sha256": "b777255287c562ae1d6f2f07a13fca726b07753fcf7d400e9ab2c5e774ef76c4",
+  "protocol_notes_sha256": "415021fbf173575b549c242b00ff581d16a8cf0c69c28c9fd687238a1600fa85",
+  "benchmark_source_sha256": "81885b02c0b9285e8123fb06bcb1df2d304cc27c1a9ec3c2e6f2428213c0fc64",
+  "executable_sha256": "5154d055c081b4ee571dc30613b6386bcaeb7d05180b97b6d2064cf7e27d99d2",
+  "git_revision_at_run": "12a2cf364171e7bd53be85a7e292d610355f1799",
+  "dataset_sha256": {
+    "articles.tsv": "a70d592a51542cf8bcf69fd166ba9c4045765d5a0e321ad4673766b1c62344be",
+    "links.tsv": "fc2352342a87b993c077e34233e4ca0a980968ba4587c491f24e1f11e823a24d"
+  },
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.39",
+  "cpu": "11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz",
+  "available_logical_cpus": 16,
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "compile_command": [
+    "make",
+    "-B",
+    "all",
+    "test",
+    "CXX=g++",
+    "CXXFLAGS=-std=c++17 -O2 -Wall -Wextra -Wpedantic"
+  ],
+  "python": "3.14.5",
+  "build_log": "mkdir -p build\ng++ -Isrc -std=c++17 -O2 -Wall -Wextra -Wpedantic src/hash_tables.cpp src/graph.cpp src/main.cpp src/workloads.cpp   -o build/t14\ng++ -Isrc -std=c++17 -O2 -Wall -Wextra -Wpedantic src/hash_tables.cpp src/graph.cpp tests/hash_tables_test.cpp   -o build/hash-tables-test\n./build/hash-tables-test\nTen-slot trace for missing X: 2 comparisons with chaining, 4 with linear probing.\nAll hash-table checks passed.",
+  "verification": "Verified 4604 titles, 119882 directed links, 512 absent keys and 768 graph paths in all four configurations.",
+  "trials": 100,
+  "incomplete_trials": 0,
+  "wall_seconds": 23.693,
+  "finished_at_utc": "2026-11-20T15:59:55+00:00"
+}
